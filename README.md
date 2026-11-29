@@ -1,6 +1,6 @@
 # Gen-Tox
 
-Python implementation of generative models for hepatic gene expression profile generation.
+Python scripts for training generative models (GAN, VAE, and Transformer) and generating hepatic gene expression profiles.
 
 ## Code Description
 
@@ -23,7 +23,6 @@ The code was developed using Python 3.11.11 with the following libraries:
 - Pandas 2.2.3
 - TensorFlow 2.20.0
 - Scikit-learn 1.6.1
-- SciPy 1.15.2
 - Matplotlib 3.10.6
 
 ## Data
